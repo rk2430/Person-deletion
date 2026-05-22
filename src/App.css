@@ -1,0 +1,22 @@
+/* App.css */
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+table{
+  margin-top: 20px;
+}
+
+button{
+  padding: 6px 12px;
+  background-color: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover{
+  background-color: darkred;
+}
